@@ -74,9 +74,8 @@ Another game I created for this course was an adapted version of the Queen's Blo
 
 Since Fall 2026, I have been the Vice President of NU Wireless. NU Wirless is the oldest still-running club at Northeastern and focuses on Amateur Radio. As Vice President, I handle event booking and managment by working with the Center for Student Involvment. Additionally, I work with the President and the rest of E-Board to plan meetings, table at events, and prepare presentations.
 
-Prior to being VP, I was the Head of Outreach for Wireless. As Outreach Coordinator, my duties primarily consist of spreading awarness of our club, upcoming meetings, and events we are hosting. I run our Instagram -- nuwireless -- where I create posts and stories leading up to our wide variety of events, as well as document our meetings with photos i take. 
+Prior to being VP, I was the Head of Outreach for Wireless. As Outreach Coordinator, my duties consisted of spreading awarness of our club, upcoming meetings, and events we are hosting. I ran our Instagram -- nuwireless -- where I created posts and stories leading up to our wide variety of events, as well as document our meetings with photos I took. 
 
-In addition to running the Instagram, I table at club festivals to recruit new  members and assist in the running of our numerous workshops on soldering, git, and more. 
 
 @subsection{Student Government Association - Senator | Spring 2027 - Present}
 
